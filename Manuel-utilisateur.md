@@ -1,5 +1,7 @@
 # Manuel d'utilisation — DriverControl24 pour REAPER
 
+🇬🇧 [English version](User-manual) · 🇫🇷 Français
+
 Ce manuel décrit **tout ce que le driver fait avec la surface Digidesign Control|24 dans REAPER** : quel bouton, quel fader ou quel encodeur commande quoi.
 
 Il complète le *Guide de la surface Control 24* d'origine (conçu pour Pro Tools) : les noms des boutons sont ceux imprimés sur la console. **Seules les fonctions décrites ici sont gérées par le driver** ; un bouton qui n'est pas cité n'a pas d'action dans REAPER.
